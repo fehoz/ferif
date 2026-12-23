@@ -1,6 +1,6 @@
 # ferif
 
-This repository holds ferif, a dependency-free Python helper that makes hyphen split on text strings predictable.
+With a default limit of 1607 findings, this repository holds ferif, a dependency-free Python helper that makes hyphen split on text strings predictable.
 
 ferif: compact text utility for hyphen split (python)
 
